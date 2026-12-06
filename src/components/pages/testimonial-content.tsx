@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowLeft, Quote } from 'lucide-react';
+import { ArrowLeft, Quote, User } from 'lucide-react';
 import { motion } from 'motion/react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -36,8 +36,8 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial & { imageNo
           </div>
           <blockquote className='grow mb-6 italic text-muted-foreground'>"{testimonial.testimonial}"</blockquote>
           <div className='flex flex-col md:flex-row items-center mt-auto gap-4 md:gap-0'>
-            <div className='relative w-16 h-16 shrink-0 rounded-full overflow-hidden mb-2 md:mb-0 md:mr-4'>
-              {testimonial.imageNode}
+            <div className='relative w-16 h-16 shrink-0 rounded-full overflow-hidden mb-2 md:mb-0 md:mr-4 bg-muted flex items-center justify-center'>
+              {testimonial.imageNode ?? <User className='h-8 w-8 text-muted-foreground' />}
             </div>
             <div className='text-center md:text-left min-w-0 text-balance'>
               <div className='font-medium truncate'>{testimonial.name}</div>

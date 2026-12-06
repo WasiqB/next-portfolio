@@ -115,5 +115,13 @@
     "featured": true,
     "avatar": "https://w8wm6ag6dp.ufs.sh/f/u6Px0nITGQsNiZLf756pJ9UdSoHf40ZLg1VaYOsqXDuI2Pbx",
     "testimonial": "Worked with Wasiq on a project and what stood out was how he actually took time to understand what we needed before jumping in. No wasted effort, no miscommunication. He'd ask the right questions upfront and then just execute fast. Made the whole thing move quicker. Would definitely work with him again."
+  },
+  {
+    "name": "Anthony D'Souza",
+    "title": "Solution Architect",
+    "company": "Lionbridge",
+    "category": "client",
+    "featured": true,
+    "testimonial": "A shout-out to Wasiq, who spent the last four months with our team as an Automation Test Engineer. He took ownership of automating one of our most critical workflows, the end-to-end flight search and booking flow, using Playwright and TypeScript. That coverage of a complex, multi-step journey has given the team more confidence in the release. Wasiq was dependable, picked up our product quickly, and worked well with both developers and QA. I'd recommend him for a solid automation engineer."
   }
 ]

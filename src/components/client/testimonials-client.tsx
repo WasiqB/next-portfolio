@@ -1,6 +1,6 @@
 'use client';
 
-import { ChevronLeft, ChevronRight, Quote } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Quote, User } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
@@ -81,8 +81,10 @@ export default function TestimonialsClient({ testimonialSection, testimonials }:
                     "{featuredTestimonials[currentIndex].testimonial}"
                   </blockquote>
                   <div className='flex flex-col md:flex-row items-center mt-auto gap-4 md:gap-0'>
-                    <div className='relative w-12 h-12 rounded-full overflow-hidden mb-2 md:mb-0 md:mr-4'>
-                      {featuredTestimonials[currentIndex].imageNode}
+                    <div className='relative w-12 h-12 rounded-full overflow-hidden mb-2 md:mb-0 md:mr-4 bg-muted flex items-center justify-center'>
+                      {featuredTestimonials[currentIndex].imageNode ?? (
+                        <User className='h-6 w-6 text-muted-foreground' />
+                      )}
                     </div>
                     <div className='text-center md:text-left text-balance'>
                       <div className='font-medium'>{featuredTestimonials[currentIndex].name}</div>
@@ -102,7 +104,7 @@ export default function TestimonialsClient({ testimonialSection, testimonials }:
             <Button
               variant='outline'
               onClick={prevTestimonial}
-              className='absolute left-[-20px] md:left-0 top-1/2 -translate-y-1/2 bg-background/80 backdrop-blur-sm rounded-full p-2 shadow-md hover:bg-muted transition-colors'
+              className='absolute -left-5 md:left-0 top-1/2 -translate-y-1/2 bg-background/80 backdrop-blur-sm rounded-full p-2 shadow-md hover:bg-muted transition-colors'
               aria-label='Previous testimonial'
             >
               <ChevronLeft className='h-5 w-5' />
@@ -110,7 +112,7 @@ export default function TestimonialsClient({ testimonialSection, testimonials }:
             <Button
               variant='outline'
               onClick={nextTestimonial}
-              className='absolute right-[-20px] md:right-0 top-1/2 -translate-y-1/2 bg-background/80 backdrop-blur-sm rounded-full p-2 shadow-md hover:bg-muted transition-colors'
+              className='absolute -right-5 md:right-0 top-1/2 -translate-y-1/2 bg-background/80 backdrop-blur-sm rounded-full p-2 shadow-md hover:bg-muted transition-colors'
               aria-label='Next testimonial'
             >
               <ChevronRight className='h-5 w-5' />

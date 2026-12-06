@@ -16,14 +16,14 @@ export default function Testimonials() {
 
   const testimonialsWithImages = testimonials.map((testimonial, index) => ({
     ...testimonial,
-    imageNode: (
+    imageNode: testimonial.avatar ? (
       <ImageBox
         imageUrl={testimonial.avatar}
         imageClassName='object-cover'
         priority={index < 4}
         alt={testimonial.name}
       />
-    ),
+    ) : null,
   }));
 
   return (
